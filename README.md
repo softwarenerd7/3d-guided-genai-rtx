@@ -11,6 +11,14 @@ The blueprint produces high-quality outputs by leveraging the FLUX.dev NIM, usin
 
 This blueprint is ready for non-commercial use. Contact sales@blackforestlabs.ai for commercial terms.
 
+## Warp · Oz · Vercel demo
+
+An interactive web demo and Oz cloud environment configuration lives in [`demo/`](demo/README.md). It simulates the depth-guided pipeline and documents how to run agents on **Warp**, orchestrate with **Oz**, and deploy the UI to **Vercel**.
+
+```bash
+cd demo/web && npm ci && npm run dev
+```
+
 > This blueprint supports the following NVIDIA GPUs:  RTX 5090, RTX 5090 Laptop, RTX 5080, RTX 4090, RTX 4090 Laptop, RTX 4080, RTX 6000 Ada. We recommend at least 48 GB of system RAM. 
 
 <details>

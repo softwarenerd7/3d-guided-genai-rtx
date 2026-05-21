@@ -1,3 +1,5 @@
 ComfyUI_windows_portable/**
 ComfyUI_windows_portable_nvidia.7z
-*.log
+*.logdemo/web/node_modules/
+demo/web/.next/
+.vercel
